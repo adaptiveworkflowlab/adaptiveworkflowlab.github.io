@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adaptive Workflow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 400;
+      background-color: #ffffff;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      padding: 28px 40px;
+    }
+
+    header h1 {
+      font-size: 1rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: #aaa;
+      text-transform: uppercase;
+    }
+
+    /* Main content */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .tagline {
+      max-width: 520px;
+      text-align: center;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #555;
+      font-weight: 400;
+    }
+
+    /* Footer */
+    footer {
+      padding: 20px 40px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: #bbb;
+      letter-spacing: 0.03em;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header {
+        padding: 20px 24px;
+      }
+
+      header h1 {
+        font-size: 0.85rem;
+      }
+
+      main {
+        padding: 24px;
+      }
+
+      .tagline {
+        font-size: 0.95rem;
+      }
+
+      footer {
+        padding: 16px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Adaptive Workflow</h1>
+  </header>
+
+  <main>
+    <p class="tagline">
+      Adaptive Workflow is a structural philosophy for<br>
+      leading and evolving organizations in complexity.
+    </p>
+  </main>
+
+  <footer>
+    Adaptive Workflow &copy; 2026
+  </footer>
+
+</body>
+</html>
